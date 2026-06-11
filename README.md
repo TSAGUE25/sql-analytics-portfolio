@@ -253,6 +253,7 @@ analytics.export_markdown('reports/sql_report.md')
 
 ---
 
-*Auteur : Emmanuel TSAGUE — Data Scientist / Data Analyst*  
-*Domaines : E-Commerce · Finance · Performance opérationnelle · CRM*  
+*Auteur : Emmanuel TSAGUE — Data Scientist / Data Analyst*
+*Domaines : E-Commerce · Finance · Performance opérationnelle · CRM*
+*Contact : emmatsague@yahoo.fr*
 *Données : entièrement simulées — aucune donnée réelle ou confidentielle*
