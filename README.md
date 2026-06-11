@@ -1,4 +1,4 @@
-# SQL Analytics Portfolio
+﻿# SQL Analytics Portfolio
 
 > 10 requêtes SQL avancées sur un schéma e-commerce SQLite — window functions, CTE, cohortes, RFM, market basket analysis, dashboard exécutif.  
 > **Stack :** SQL · Python · SQLite · pandas
@@ -243,6 +243,13 @@ print(df_top)
 analytics.run_all()
 analytics.export_markdown('reports/sql_report.md')
 ```
+
+
+## Contributors
+
+| Nom | Role | GitHub |
+|-----|------|--------|
+| **TSAGUE Emmanuel** | Data Scientist - auteur principal | [@TSAGUE25](https://github.com/TSAGUE25) |
 
 ---
 
